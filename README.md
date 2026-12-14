@@ -1,0 +1,2 @@
+# eqsim
+earthquake simulaator
